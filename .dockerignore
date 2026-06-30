@@ -1,0 +1,53 @@
+# === Środowiska wirtualne i cache ===
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# === Git ===
+.git/
+.gitignore
+
+# === IDE i edytory ===
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# === Sekrety — KRYTYCZNE ===
+.env
+*.env
+.env.local
+.env.*.local
+
+# === Dane lokalne ===
+data/uploads/
+data/documents.json
+data/chroma/
+test_files/
+
+# === Pliki testowe / robocze ===
+test_*.py
+*_test.py
+*.log
+
+# === Cache HuggingFace lokalny ===
+.cache/
+
+# === Docker meta ===
+Dockerfile
+.dockerignore
+
+# === Pliki dokumentacji niepotrzebne w obrazie ===
+README.md
+LICENSE
+*.md
+
+# === Jupyter ===
+.ipynb_checkpoints/
+*.ipynb

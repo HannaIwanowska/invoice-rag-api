@@ -743,4 +743,3 @@ Używany obraz bazowy `nvidia/cuda:12.1.0-runtime-ubuntu22.04` jest oznaczony pr
 ## Autor
 
 Hanna Iwanowska
-Projekt zaliczeniowy z przedmiotu **Wdrażanie AI**, SGGW, 2026.

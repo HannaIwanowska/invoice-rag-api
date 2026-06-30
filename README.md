@@ -56,7 +56,6 @@ System składa się z następujących komponentów:
 Projekt/
 │
 ├── app/                          # Kod aplikacji
-│   ├── __init__.py
 │   ├── main.py                   # FastAPI app + endpointy
 │   ├── schemas.py                # Modele Pydantic (request/response)
 │   ├── storage.py                # Persystentny store dokumentów (JSON)
